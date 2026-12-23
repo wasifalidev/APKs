@@ -55,7 +55,7 @@ My work is centered around **learning, building, and improving consistently**.
 You can explore my work, projects, and platforms here:
 
 🌐 **Developers Tech**  
-https://developerstech.netlify.app
+https://developerstech.site
 
 🌐 **Personal Portfolio**  
 https://wasifalidev.netlify.app
