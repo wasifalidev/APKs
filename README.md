@@ -58,7 +58,7 @@ You can explore my work, projects, and platforms here:
 https://developerstech.site
 
 🌐 **Personal Portfolio**  
-https://wasifalidev.netlify.app
+https://wasifali.developerstech.site
 
 ---
 
